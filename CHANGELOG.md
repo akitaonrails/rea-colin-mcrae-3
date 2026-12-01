@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## [0.5.2] - 2026-12-01
+
 ### Changed
 
 - Updated `rea-launcher-sdk` to `v0.12.8`.
