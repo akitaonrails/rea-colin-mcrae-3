@@ -40,6 +40,7 @@ DpadDown = Keyboard(DownArrow)
 DpadLeft = Keyboard(LeftArrow)
 DpadRight = Keyboard(RightArrow)
 ButtonA = Compound(Button(4), Keyboard(Enter))
+ButtonStart = Compound(Button(10), Keyboard(Esc))
 
 [Properties]
 UseBuiltInProperties = yes
@@ -100,6 +101,7 @@ DpadDown = Keyboard(DownArrow)
 DpadLeft = Keyboard(LeftArrow)
 DpadRight = Keyboard(RightArrow)
 ButtonA = Compound(Button(4), Keyboard(Enter))
+ButtonStart = Compound(Button(10), Keyboard(Esc))
 
 [Properties]
 UseBuiltInProperties = yes

@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+### Changed
+
+- Updated `rea-launcher-sdk` to `v0.12.8`.
+
+### Fixed
+
+- Gamepads (`gamepad = rally`): pressing **Start** on an Xbox / XInput
+  controller now also sends `Escape` (`ButtonStart = Compound(Button(10),
+  Keyboard(Esc))` in `Xidi.ini`), so **Start** pauses races and backs out of
+  menus without changing Xidi's 12-button, 4-axis controller layout or
+  invalidating saved controller bindings.
+
 ## [0.5.1] - 2026-11-21
 
 ### Changed

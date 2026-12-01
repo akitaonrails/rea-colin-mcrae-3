@@ -8,10 +8,10 @@
 //! braking) and ignores the physical left-stick Y so resting thumbs can't
 //! open the throttle. The game's menus answer only the keyboard, so the
 //! d-pad is the arrow keys (no hat: the Controls menu would read both and
-//! move twice) and A presses Enter as well as its button. The game stores
-//! pad bindings by the controller's layout; `profile` writes the ones
-//! validated on this layout. Xidi also lets pads be plugged in and
-//! swapped while the game runs.
+//! move twice) and A and Start press Enter and Escape as well as their
+//! buttons. The game stores pad bindings by the controller's layout;
+//! `profile` writes the ones validated on this layout. Xidi also lets pads
+//! be plugged in and swapped while the game runs.
 
 use crate::config::Gamepad;
 
@@ -39,7 +39,8 @@ DpadUp = Keyboard(UpArrow)\n\
 DpadDown = Keyboard(DownArrow)\n\
 DpadLeft = Keyboard(LeftArrow)\n\
 DpadRight = Keyboard(RightArrow)\n\
-ButtonA = Compound(Button(4), Keyboard(Enter))\n"
+ButtonA = Compound(Button(4), Keyboard(Enter))\n\
+ButtonStart = Compound(Button(10), Keyboard(Esc))\n"
         }
     };
     Some(format!(
@@ -71,8 +72,8 @@ pub fn note(preset: Gamepad) -> &'static str {
         Gamepad::Rally => {
             "Left stick steers, the triggers are the pedals (both at once: \
              left-foot braking) and a resting thumb can't open the throttle. \
-             The d-pad and A also work the menus, as the arrow keys and \
-             Enter."
+             The d-pad, A and Start also work the menus and pause, as the \
+             arrow keys, Enter and Escape."
         }
         Gamepad::Standard => {
             "Xidi passes the pad through as it reports itself; bind steering \
@@ -97,7 +98,8 @@ mod tests {
         assert!(t.contains("TriggerRT = Axis(Y, -)"));
         assert!(t.contains("TriggerLT = Axis(Y, +)"));
         // The layout `profile`'s bindings were validated on: the d-pad is
-        // keys only, A keeps its button and adds Enter, nothing else is a key.
+        // keys only, A and Start keep their buttons and add Enter and Esc,
+        // nothing else is a key.
         let keys: Vec<&str> = t.lines().filter(|l| l.contains("Keyboard(")).collect();
         assert_eq!(
             keys,
@@ -107,6 +109,7 @@ mod tests {
                 "DpadLeft = Keyboard(LeftArrow)",
                 "DpadRight = Keyboard(RightArrow)",
                 "ButtonA = Compound(Button(4), Keyboard(Enter))",
+                "ButtonStart = Compound(Button(10), Keyboard(Esc))",
             ]
         );
         assert!(t.contains("DeadzonePercentStickLeft = 5"));

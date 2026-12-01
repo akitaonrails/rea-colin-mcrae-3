@@ -209,11 +209,12 @@ Pick the **Rally** preset (the default) and play.
 | Right trigger / left trigger | | Throttle / brake (both at once for left-foot braking) |
 | D-pad | Move | |
 | A | Select | |
+| Start | Back | Pause |
 
 Xidi (bundled) makes a modern XInput pad a game controller, and resting
 thumbs can't open the throttle. You can swap pads while the game runs. The
-game's menus answer only the keyboard, so the d-pad and A also press the
-arrow keys and Enter.
+game's menus and pause screen answer only the keyboard, so the d-pad, A and
+Start also press the arrow keys, Enter and Escape.
 
 - A new profile starts with the pad as its controller and vibration at
   Medium. A profile from an earlier install that points at the keyboard
