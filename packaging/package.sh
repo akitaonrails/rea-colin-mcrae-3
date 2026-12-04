@@ -66,7 +66,7 @@ for dll in msvcp140 msvcp140_atomic_wait concrt140 vcruntime140; do
   [ -f "$WORK/vcdll/$dll.dll_x86" ] || { echo "VC++ runtime: $dll.dll not found" >&2; exit 1; }
   mv "$WORK/vcdll/$dll.dll_x86" "$TP/xidi/$dll.dll"
 done
-cp "$WORK/dxvk-3.1.1/x32/d3d9.dll" "$TP/dxvk/"
+cp "$WORK/dxvk-3.2/x32/d3d9.dll" "$TP/dxvk/"
 pin_verify "$TP/dxvk/d3d9.dll" "$(pin_sha dxvk-d3d9-sha256)"
 cp packaging/licenses/DXVK-LICENSE "$TP/dxvk/LICENSE"
 cp packaging/licenses/SilentPatchCMR3-LICENSE "$TP/silentpatch/LICENSE"

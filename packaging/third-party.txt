@@ -31,11 +31,11 @@ vcredist https://download.visualstudio.microsoft.com/download/pr/990c720a-46ce-4
 # DRM-free ones the late re-releases shipped.
 patcher https://github.com/CookiePLMonster/SilentPatchCMR3/releases/download/BUILD-2.1/CMR3Patcher.zip 661008fa5ca0f25a306dfd230e8e35ef044c11601d5b38b1bbb8890464d1c913 mirror https://github.com/akitaonrails/rea-colin-mcrae-3/releases/download/thirdparty/CMR3Patcher.zip
 
-# DXVK v3.1.1 (Zlib) — the d3d9.dll that draws through Vulkan under
+# DXVK v3.2 (Zlib) — the d3d9.dll that draws through Vulkan under
 # Wine; only the 32-bit file from the release tarball goes into the
 # package.
-dxvk https://github.com/doitsujin/dxvk/releases/download/v3.1.1/dxvk-3.1.1.tar.gz 40565b4a724aadc4433fa4e010b4b23916d9b1f1baeee64e17186db94f54e608 mirror https://github.com/akitaonrails/rea-colin-mcrae-3/releases/download/thirdparty/dxvk-3.1.1.tar.gz
-dxvk-d3d9-sha256 - 265888c31ca78dffa290c39cb7e50bfb02762590e41927906e46fb32f01497fa
+dxvk https://github.com/doitsujin/dxvk/releases/download/v3.2/dxvk-3.2.tar.gz 17449ed21602377971289eb2984750699825ac1bac3bbfa2426b2bba0f355692 mirror https://github.com/akitaonrails/rea-colin-mcrae-3/releases/download/thirdparty/dxvk-3.2.tar.gz
+dxvk-d3d9-sha256 - 6db168cd45c664e8143d69936f5f70bbb7e1f51e806537e1b95f21843bf2edfb
 
 # HD UI v1.0.1 by Bekoha — fonts and race graphics redrawn for 4K (owner
 # decision, like the 1998 game's HD art pack; credited in THIRD_PARTY.md).

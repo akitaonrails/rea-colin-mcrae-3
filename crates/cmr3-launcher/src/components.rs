@@ -293,16 +293,23 @@ fn install_xidi_over(
 /// DXVK's d3d9.dll next to the game under Wine (Vulkan) — or taken out
 /// again (a d3d9.dll of the game's own comes back). On Windows this is
 /// never installed: the system's own Direct3D is the right one there.
+/// DXVK `x32/d3d9.dll` digests earlier releases (0.1.0-0.5.2, DXVK 3.1.1)
+/// installed before the ledger existed, so pre-ledger runtimes upgrade to
+/// DXVK 3.2 or take DXVK out cleanly.
+const EARLIER_DXVK: [&str; 1] =
+    ["265888c31ca78dffa290c39cb7e50bfb02762590e41927906e46fb32f01497fa"];
+
 pub fn install_dxvk(game: &Path, runtime: &Path, bundle: &Path, on: bool) -> io::Result<Installed> {
     let from = bundle.join("dxvk/d3d9.dll");
     let mut ledger = ledger(game, runtime);
-    let ours: Vec<Vec<u8>> = fs::read(&from).into_iter().collect();
-    let ours: Vec<&[u8]> = ours.iter().map(Vec::as_slice).collect();
+    let current: Vec<Vec<u8>> = fs::read(&from).into_iter().collect();
+    let known = ledger.known_with_earlier("d3d9.dll", current.clone(), &EARLIER_DXVK)?;
+    let ours: Vec<&[u8]> = known.iter().map(Vec::as_slice).collect();
     if !on {
         ledger.take_out("d3d9.dll", &ours)?;
         return Ok(Installed::Done);
     }
-    let Some(bytes) = ours.first() else {
+    let Some(bytes) = current.first() else {
         return Ok(Installed::NotBundled);
     };
     Ok(put(&mut ledger, "d3d9.dll", bytes, &ours)?.unwrap_or(Installed::Done))

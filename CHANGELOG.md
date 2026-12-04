@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Updated bundled Linux DXVK (`x32/d3d9.dll`) from `v3.1.1` to `v3.2` ([#5](https://github.com/akitaonrails/rea-colin-mcrae-3/issues/5)).
+
 ## [0.5.2] - 2026-12-01
 
 ### Changed
