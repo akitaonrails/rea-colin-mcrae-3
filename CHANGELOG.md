@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## [0.5.4] - 2026-12-06
+
 ### Changed
 
 - Updated `rea-launcher-sdk` to `v0.13.0`. Its wheel layer (`rea_dinput.dll`)
