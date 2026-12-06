@@ -262,6 +262,14 @@ and a test. Every setting is also a `launcher.cfg` key and a flag
   pick them in the Wheel tab, or run **Calibrate pedals** once; they are
   merged into the one wheel the game sees. Pedals plugged into the base
   need nothing.
+- **Pedals without a calibration:** when the Wheel tab has none for your
+  wheel, the shared calibration the rea arcade hubs and RAD Mobile's wheel
+  wizard write (`wheel.ini` in the shared `rea` data folder; on Linux
+  `~/.local/share/rea/wheel.ini`) is used. Without either, the pedals are
+  found from where they rest once they have held still for 2 seconds:
+  keep your feet off them as the game starts (they read released until
+  then). A wheel that reports nothing until it moves (a Fanatec CSL DD
+  standing still) is handled.
 - **Wheels with an Xbox mode** (Logitech G920/G923 Xbox, Thrustmaster
   T248X and others) can show up as a pad: switch the wheel to its PC
   mode, or set the Gamepad option to **Off** so Xidi doesn't take it.
