@@ -594,3 +594,28 @@ only, and taken out again; the launcher never writes it.
 | Windows | NOT RUN | the ASI loader is the same `dsound.dll` on Windows; check the layer loads there with the hardware pass |
 
 2026-11-13, SDK v0.9.0 pinned (tag c8afb83): the release package through `cmr3-play --play`, headless, wheel support on — `rea_dinput 0.9.0: mode on`, the game's `CreateDevice` of the virtual wheel and `DIPROP_RANGE` on X, Y, Z and Rz all `0x0`, the seeded record kept (player 1 → device 2), and Alt+F4 ended the game (launcher: `game exited with 0`).
+
+## Optional racing line prototype
+
+On a ROG Ally with Bazzite, Proton and the variant B executable, the initial
+overlay ran on Spain SS1 and Japan SS1. The multi-country prototype in
+Warwick (UK21) drew 452 triangles at the start, zero after Y while paused,
+and 452 again after the next press. The profile checksum was unchanged.
+
+The standalone Rust generator in this proposal replaces the local prototype's
+offline tools and generates Spain SS1 and Japan SS1 without any saved lines.
+The 126 local geometry inputs passed the route-following and cue checks,
+including a second pass over the start of the eight closed circuits. The
+32-bit ASI compiled with MinGW. The public build adds an executable hash
+guard and runtime marker check, corrects the sign of the left wing height
+and stores preferences under Lines. A full in-game pass with that build
+is still needed. The checks above do not establish lap times or visual
+quality on every course.
+
+The spaced chevron revision passed the four-colour and geometry checks
+on 126 locally generated routes. A 21-second drive in the local Spain SS1
+build showed blue guidance on straights, a braking zone before the hairpin
+and a return to blue on exit. The pause control hid and restored the arrows.
+The profile checksum matched the pre-test snapshot. The public module was
+compiled and exercised offline with the same route tests. Other stages have
+not been driven individually with this revision.

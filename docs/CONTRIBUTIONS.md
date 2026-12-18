@@ -54,3 +54,18 @@ modes under Wine, measured", M2).
 - The `CMR3` profile layout (repo detail).
 - Anything about the DRM-free conversion beyond "use the SilentPatch
   project's DRM-free patcher" (wiki policy; already documented there).
+
+## C3 — Optional driving advice
+
+Target: PCGamingWiki, Colin McRae Rally 3, gameplay enhancements.
+Status: needs verification with the public build before posting.
+
+> The optional racing line overlay supports the DRM-free 1.1 variant B
+> executable in the launcher's private runtime. Generate the routes from
+> your own tracks first. In a single-player stage, pause and press Y on
+> the first Xbox controller or F6 to switch the line on or off. Blue
+> suggests accelerating, yellow signals caution, orange indicates moderate
+> braking and red indicates hard braking.
+
+Evidence: [runtime notes](RUNTIME_NOTES.md#optional-racing-line-prototype)
+and [build instructions](../extras/ideal-line/README.md).

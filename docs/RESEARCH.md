@@ -115,3 +115,11 @@ mismatched record, the launcher keeps each controller's record in a
 side file (`CMR3.controllers`) and puts the right one in each slot
 before every start; the pad behind the wheel gets owner −1 so it
 doesn't take player 1 over.
+
+## Optional racing line
+
+The bundled Ultimate ASI Loader provides the entry point. SilentPatch fixes
+the display and Xidi handles controls. Neither supplies in-world braking
+advice. The [prototype](../extras/ideal-line/README.md) reuses that loader
+and adds a local route generator and a Direct3D 9 overlay. No new bundled
+dependency. See [C3](CONTRIBUTIONS.md#c3--optional-driving-advice).
