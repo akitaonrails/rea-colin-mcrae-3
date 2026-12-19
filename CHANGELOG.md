@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## [0.6.0] - 2026-12-19
+
 ### Added
 
 - An optional [racing line experiment](extras/ideal-line/README.md) for
