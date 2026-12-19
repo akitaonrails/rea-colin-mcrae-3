@@ -6,8 +6,23 @@
 
 - An optional [racing line experiment](extras/ideal-line/README.md) for
   contributors, with spaced chevrons and four speed-dependent colours.
-  The generator runs locally on the player's tracks. The
-  add-on stays outside the standard launcher packages.
+  The generator runs locally on the player's tracks. The add-on stays
+  outside the standard launcher packages ([#7](https://github.com/akitaonrails/rea-colin-mcrae-3/pull/7)).
+
+### Changed
+
+- Updated `rea-launcher-sdk` to `v0.16.0`.
+
+### Fixed
+
+- Windows 10/11: the default `Saved Games\Colin McRae Rally 3` folder is
+  resolved through `FOLDERID_SavedGames` (`SHGetKnownFolderPath`), falling
+  back to `%USERPROFILE%\Saved Games`, so a redirected `Saved Games` known
+  folder is respected (`rea-launcher-sdk` `v0.16.0`).
+- Wheel layer (`rea_dinput.dll`): recognises Logitech's RS50 direct-drive
+  wheel base (`046d:c276`) and keeps `lY`/`lRz` for accelerator and brake
+  when rim dual-clutch paddles on `lRx`/`lRy` also rest at `+32767`
+  (`rea-launcher-sdk` `v0.16.0`).
 
 ## [0.5.5] - 2026-12-14
 
