@@ -9,6 +9,7 @@ SDK's `docs/CONTRIBUTIONS.md` (C1, C2); keep both in step.
 | --- | --- | --- | --- |
 | C1 | A new profile has no controller selected, and the default joystick bindings put steering on the right stick | PCGamingWiki *Colin McRae Rally 3*, Issues fixed | **ready** (verified with an 8BitDo and an Xbox pad, `docs/RUNTIME_NOTES.md` v0.1.1); not posted |
 | C2 | Under Wine/Proton: WineD3D gives about 10 FPS at 4K (use DXVK); exclusive fullscreen picks the wrong monitor and rewrites WIDTH/HEIGHT/ADAPTER (use borderless or gamescope) | PCGamingWiki (no Linux notes yet); AppDB 7563 only after a plain-Wine run | **ready** for PCGamingWiki; AppDB needs a plain-Wine run; not posted |
+| C3 | Optional single-player D3D9 racing line overlay (`extras/ideal-line`) for DRM-free 1.1 variant B | PCGamingWiki *Colin McRae Rally 3*, Gameplay enhancements | **needs verification** with the public build before posting |
 
 ## C1 — Controller does nothing in a new profile
 
@@ -54,3 +55,18 @@ modes under Wine, measured", M2).
 - The `CMR3` profile layout (repo detail).
 - Anything about the DRM-free conversion beyond "use the SilentPatch
   project's DRM-free patcher" (wiki policy; already documented there).
+
+## C3: Optional driving advice
+
+Target: PCGamingWiki, Colin McRae Rally 3, gameplay enhancements.
+Status: needs verification with the public build before posting.
+
+> The optional racing line overlay supports the DRM-free 1.1 variant B
+> executable in the launcher's private runtime. Generate the routes from
+> your own tracks first. In a single-player stage, pause and press Y on
+> the first Xbox controller or F6 to switch the line on or off. Blue
+> suggests accelerating, yellow signals caution, orange indicates moderate
+> braking and red indicates hard braking.
+
+Evidence: [runtime notes](RUNTIME_NOTES.md#optional-racing-line-prototype)
+and [build instructions](../extras/ideal-line/README.md).

@@ -22,6 +22,7 @@ longer history (what was tried and why) is in `docs/PLAN.md` and
 | [innoextract](https://constexpr.org/innoextract/) 1.9 (Daniel Scharrer) | unpacks Inno Setup installers without running them | zlib (links Boost, liblzma, libstdc++) | yes (1.9, 2020; packages still maintained) | **bundle** the official Windows build (`components/`), through the SDK's `sdk/packaging/innoextract.sh`; unpacks the Magipack repack (below) |
 | Wheels: community fixes for CMR3 | — | — | — | **none exists** (checked 2026-11-13: PCGamingWiki, GitHub, mod sites). PCGW's "Force Feedback Restore Module" is a Xidi ini that gives pads rumble only. Wheels go through the SDK's own in-game DirectInput layer (`rea-launcher-dinput`), below |
 | PCGamingWiki, ProtonDB, WineHQ AppDB 7563 | known issues, Linux reports | — | — | read; our own Linux findings drafted in `docs/CONTRIBUTIONS.md` |
+| Optional single-player racing line (`extras/ideal-line`) | road-aligned braking and speed chevrons generated offline from the player's BGX tracks | repo licence | yes | **our own** optional source extra outside the standard package; draft `C3` in `docs/CONTRIBUTIONS.md` |
 
 ## Owner decisions
 
@@ -115,3 +116,11 @@ mismatched record, the launcher keeps each controller's record in a
 side file (`CMR3.controllers`) and puts the right one in each slot
 before every start; the pad behind the wheel gets owner −1 so it
 doesn't take player 1 over.
+
+## Optional racing line
+
+The bundled Ultimate ASI Loader provides the entry point. SilentPatch fixes
+the display and Xidi handles controls. Neither supplies in-world braking
+advice. The [prototype](../extras/ideal-line/README.md) reuses that loader
+and adds a local route generator and a Direct3D 9 overlay. No new bundled
+dependency. See [C3](CONTRIBUTIONS.md#c3-optional-driving-advice).
