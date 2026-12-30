@@ -52,8 +52,8 @@ tar -xzf "$(fetch vkbasalt)" -C "$WORK"
 cp "$WORK/sp/SilentPatchCMR3.asi" "$WORK/sp/dinput8.dll" "$WORK/sp/ReadMe.txt" "$TP/silentpatch/"
 cp "$WORK/patcher/patcher/xdelta.exe" "$WORK/patcher/patcher/efigs.xdelta" \
    "$WORK/patcher/patcher/polish.xdelta" "$WORK/patcher/ReadMe-Patcher.txt" "$TP/patcher/"
-cp "$WORK/xidi/Xidi-v5.0.0/Win32/dinput8.dll" "$WORK/xidi/Xidi-v5.0.0/Win32/Xidi.32.dll" "$TP/xidi/"
-cp "$WORK/xidi/Xidi-v5.0.0/LICENSE" "$TP/xidi/LICENSE"
+cp "$WORK/xidi/Xidi-v5.0.1/Win32/dinput8.dll" "$WORK/xidi/Xidi-v5.0.1/Win32/Xidi.32.dll" "$TP/xidi/"
+cp "$WORK/xidi/Xidi-v5.0.1/LICENSE" "$TP/xidi/LICENSE"
 cabextract -q -d "$WORK/vc" "$(fetch vcredist)"
 for cab in "$WORK"/vc/a*; do
   if cabextract -l "$cab" 2>/dev/null | grep -q 'vcruntime140.dll_x86'; then

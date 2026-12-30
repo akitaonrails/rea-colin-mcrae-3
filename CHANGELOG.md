@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## [0.6.2] - 2026-12-30
+
+### Changed
+
+- Updated bundled Xidi (`dinput8.dll` and `Xidi.32.dll`) from `v5.0.0` to
+  `v5.0.1`, restoring `[Import]` config support and fixing legacy DirectInput
+  buffered controller input data ([#8](https://github.com/akitaonrails/rea-colin-mcrae-3/issues/8)).
+
 ## [0.6.1] - 2026-12-20
 
 ### Changed

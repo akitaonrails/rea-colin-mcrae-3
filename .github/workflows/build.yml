@@ -22,6 +22,7 @@ jobs:
   ci:
     uses: akitaonrails/rea-launcher-sdk/.github/workflows/launcher-ci.yml@v0.17.1
     with:
+      rust-toolchain: "1.100.1"
       # The MinGW linker, zip, and the vkBasalt build (both bitnesses).
       apt-i386: true
       apt-packages: >-

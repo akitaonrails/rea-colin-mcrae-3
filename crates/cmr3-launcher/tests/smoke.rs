@@ -188,14 +188,14 @@ fn bundle_layout_is_complete() {
         assert!(bundle.join(rel).is_file(), "{rel} missing");
     }
     assert!(bundle.join("hd-ui").is_dir());
-    // The Xidi v5.0.0 Win32 build this setup was validated with.
+    // The Xidi v5.0.1 Win32 build this setup was validated with.
     assert_eq!(
         hex(&file_md5(&bundle.join("xidi/dinput8.dll"))),
-        "1d4cf3b8f7061efaf9dd4961dd31e2de"
+        "40df3527826939759b3b9136cf0d5c80"
     );
     assert_eq!(
         hex(&file_md5(&bundle.join("xidi/Xidi.32.dll"))),
-        "4beb9a6db0579fcd4033f4acaa22a9a1"
+        "0038a63b4c21b5aa073a3638e630b122"
     );
 
     let wine = std::env::var("CMR3_SMOKE_WINE").unwrap_or_else(|_| "wine".into());
